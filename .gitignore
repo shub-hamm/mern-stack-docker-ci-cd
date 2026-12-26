@@ -45,3 +45,5 @@ coverage/
 
 # Optional: Ignore local MongoDB data
 mongodb-data/
+k8s/secret.yml
+kubectl

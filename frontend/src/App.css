@@ -1,0 +1,130 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #172033;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 230px;
+  background: #111827;
+  color: white;
+  padding: 25px 18px;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+}
+
+.sidebar h2 span {
+  color: #38bdf8;
+}
+
+.sidebar p {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.sidebar div {
+  padding: 13px;
+  margin: 8px 0;
+  border-radius: 8px;
+  color: #cbd5e1;
+}
+
+.sidebar .active {
+  background: #2563eb;
+  color: white;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+header p {
+  color: #64748b;
+}
+
+.online, .healthy {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.failed {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card, .panel {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #0000000a;
+}
+
+.card p, .card small {
+  color: #64748b;
+}
+
+.card h2 {
+  color: #2563eb;
+}
+
+.panel {
+  margin-top: 25px;
+}
+
+footer {
+  margin-top: 40px;
+  color: #64748b;
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 150px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 500px) {
+  .sidebar {
+    display: none;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
